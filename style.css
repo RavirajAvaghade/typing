@@ -1,0 +1,148 @@
+body {
+    background: #000;
+    color: #00ffcc;
+    font-family: monospace;
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    text-shadow: 0 0 20px #00ffcc;
+    margin-bottom: 20px;
+}
+
+/* Top Bar */
+.top-bar span {
+    margin: 15px;
+    font-size: 20px;
+}
+
+/* 🔥 Typing Box (Main UI) */
+.text-box {
+    width: 70%;
+    margin: auto;
+    font-size: 22px;
+    line-height: 1.8;
+    text-align: left;
+    color: #666;
+    background: #111;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #00ffcc;
+}
+
+/* Typing Colors */
+.correct {
+    color: #00ffcc;
+}
+
+.wrong {
+    color: red;
+}
+
+.current {
+    border-bottom: 2px solid #00ffcc;
+}
+
+/* Input Box */
+textarea {
+    width: 70%;
+    height: 130px;
+    margin-top: 20px;
+    background: black;
+    color: #00ffcc;
+    border: 2px solid #00ffcc;
+    font-size: 16px;
+    outline: none;
+    padding: 10px;
+}
+
+/* Progress Bar */
+.progress {
+    width: 70%;
+    height: 10px;
+    background: #111;
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+#progressBar {
+    height: 10px;
+    width: 0%;
+    background: #00ffcc;
+    box-shadow: 0 0 10px #00ffcc;
+    border-radius: 5px;
+}
+
+/* Cursor Blink Effect */
+.current {
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0% { border-color: #00ffcc; }
+    50% { border-color: transparent; }
+    100% { border-color: #00ffcc; }
+}
+.result-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.95);
+    color: #00ffcc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+.hidden {
+    display: none;
+}
+
+.result-screen button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #00ffcc;
+    border: none;
+    color: black;
+    font-size: 18px;
+    cursor: pointer;
+}
+.time-select {
+    margin: 15px;
+}
+
+.time-select button {
+    padding: 8px 15px;
+    margin: 5px;
+    background: #00ffcc;
+    border: none;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+}
+.history {
+    width: 70%;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.history table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.history th, .history td {
+    border: 1px solid #00ffcc;
+    padding: 8px;
+    text-align: center;
+}
+
+.history th {
+    background: #00ffcc;
+    color: black;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cyber Typing Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>⚡ CYBER TYPING ARENA ⚡</h1>
+
+    <div class="top-bar">
+        <span id="timer">⏱️ 60</span>
+        <span id="wpm">⚡ WPM: 0</span>
+        <span id="accuracy">🎯 Accuracy: 0%</span>
+		
+    </div>
+<div class="time-select">
+    <button onclick="setTime(60)">1 Min</button>
+    <button onclick="setTime(180)">3 Min</button>
+    <button onclick="setTime(300)">5 Min</button>
+</div>
+    <div class="main">
+        <!-- 🔥 Typing Text (highlight system) -->
+        <div class="text-box" id="text"></div>
+
+        <!-- 👇 Hidden input (typing capture) -->
+        <textarea id="input" placeholder="Start typing..."></textarea>
+    </div>
+
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+
+</div>
+<div class="history">
+    <h2>📊 Your History</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Time</th>
+                <th>WPM</th>
+                <th>Accuracy</th>
+            </tr>
+        </thead>
+        <tbody id="historyData"></tbody>
+    </table>
+</div>
+<!-- 🎉 RESULT SCREEN -->
+<div id="resultScreen" class="result-screen hidden">
+
+    <h2>🎉 Typing Test Complete!</h2>
+
+    <p id="finalWPM"></p>
+    <p id="finalAccuracy"></p>
+
+    <button onclick="restartTest()">🔁 Practice Again</button>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
